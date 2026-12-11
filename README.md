@@ -6,12 +6,22 @@
 Em duas ou três frases: o que este projeto faz, para quê e para quem. Exemplo: "Lê os dados de um sensor IMU YostLab
 3-Space pela USB e publica a orientação em um tópico ROS 2, para uso no controle do triciclo do Projeto EMA."
 
+![Troque por uma foto ou GIF do projeto funcionando, guardado em docs/midia/](docs/midia/exemplo.png)
+
 | | |
 |---|---|
 | **Contexto no LARA** | projeto, linha de pesquisa ou disciplina a que pertence |
 | **Responsável** | nome e contato de quem responde pelo repositório |
 | **Situação** | ativo · concluído · arquivado |
 | **Trabalho relacionado** | TCC, dissertação, tese ou artigo (link) |
+
+## Como começar
+
+| Passo | Para quê | Onde |
+|---|---|---|
+| 1. Ver funcionando | entender o que o projeto faz antes de instalar | [Demonstração](#demonstração) |
+| 2. Rodar | instalar e executar do zero | [Como instalar](#como-instalar) e [Como rodar](#como-rodar) |
+| 3. Modificar | saber onde mexer e como enviar a mudança | [Estrutura](#estrutura) e [Como contribuir](#como-contribuir) |
 
 ## Como instalar
 
