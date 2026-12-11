@@ -1,7 +1,7 @@
 # Nome do projeto
 
-[![Qualidade LARA](https://github.com/Lara-UnB-Staging/modelo-repositorio/actions/workflows/qualidade.yml/badge.svg)](https://github.com/Lara-UnB-Staging/modelo-repositorio/actions/workflows/qualidade.yml)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Lara-UnB-Staging/modelo-repositorio/badge)](https://scorecard.dev/viewer/?uri=github.com/Lara-UnB-Staging/modelo-repositorio)
+[![Qualidade LARA](https://github.com/lara-unb/modelo-repositorio/actions/workflows/qualidade.yml/badge.svg)](https://github.com/lara-unb/modelo-repositorio/actions/workflows/qualidade.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/lara-unb/modelo-repositorio/badge)](https://scorecard.dev/viewer/?uri=github.com/lara-unb/modelo-repositorio)
 
 Em duas ou três frases: o que este projeto faz, para quê e para quem. Exemplo: "Lê os dados de um sensor IMU YostLab
 3-Space pela USB e publica a orientação em um tópico ROS 2, para uso no controle do triciclo do Projeto EMA."
@@ -18,7 +18,7 @@ Em duas ou três frases: o que este projeto faz, para quê e para quem. Exemplo:
 Do zero, em um computador limpo:
 
 ```bash
-git clone https://github.com/Lara-UnB-Staging/modelo-repositorio.git
+git clone https://github.com/lara-unb/modelo-repositorio.git
 cd modelo-repositorio
 python -m venv .venv
 .venv\Scripts\activate
@@ -85,8 +85,8 @@ do sensor só existe para ROS 1". É permitido, mas precisa estar escrito. Veja 
 
 ## Como contribuir
 
-Siga o [guia de contribuição do LARA](https://github.com/Lara-UnB-Staging/.github/blob/main/CONTRIBUTING.md). Antes de
-juntar na `main`, confira o [checklist](https://github.com/Lara-UnB-Staging/.github/blob/main/CHECKLIST.md).
+Siga o [guia de contribuição do LARA](https://github.com/lara-unb/.github/blob/main/CONTRIBUTING.md). Antes de
+juntar na `main`, confira o [checklist](https://github.com/lara-unb/.github/blob/main/CHECKLIST.md).
 
 ## Como citar
 
