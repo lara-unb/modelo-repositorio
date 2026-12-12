@@ -1,8 +1,5 @@
 # Nome do projeto
 
-[![Qualidade LARA](https://github.com/lara-unb/modelo-repositorio/actions/workflows/qualidade.yml/badge.svg)](https://github.com/lara-unb/modelo-repositorio/actions/workflows/qualidade.yml)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/lara-unb/modelo-repositorio/badge)](https://scorecard.dev/viewer/?uri=github.com/lara-unb/modelo-repositorio)
-
 Em duas ou três frases: o que este projeto faz, para quê e para quem. Exemplo: "Lê os dados de um sensor IMU YostLab
 3-Space pela USB e publica a orientação em um tópico ROS 2, para uso no controle do triciclo do Projeto EMA."
 
@@ -28,8 +25,8 @@ Em duas ou três frases: o que este projeto faz, para quê e para quem. Exemplo:
 Do zero, em um computador limpo:
 
 ```bash
-git clone https://github.com/lara-unb/modelo-repositorio.git
-cd modelo-repositorio
+git clone <endereço do repositório, no botão verde Code>
+cd <nome do repositório>
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
