@@ -16,4 +16,5 @@ permissions:
 
 jobs:
   lara:
+    if: github.event_name != 'push' || (!github.event.created && github.event.before != '0000000000000000000000000000000000000000')
     uses: lara-unb/.github/.github/workflows/qualidade.yml@main
